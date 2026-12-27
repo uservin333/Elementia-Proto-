@@ -15,6 +15,8 @@ Choose your element cards, arrange the sequence, and defeat opponents.
 - **Z** to see fold next card.
 - The results will make your hp or opponent hp decrease.
 
+Play it on [itch.io](https://ivon3.itch.io/elm)
+
 ### Card Rules
 - Red defeats Green
 - Green defeats Blue
