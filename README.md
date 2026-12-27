@@ -25,3 +25,7 @@ Choose your element cards, arrange the sequence, and defeat opponents.
 - **Author:** ivon;3
 - **Engine:** TIC-80
 - **Language:** Lua
+
+## Thanks to
+- My grandma to serve me nice Snack through this development
+- GabrielaTot for the character portrait 
